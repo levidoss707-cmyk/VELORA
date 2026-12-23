@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Legal &amp; Store Policies — VÉLORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" />
+  <style>
+    :root { --bg:#FAF8F4; --surface:#F2EEE6; --ink:#111110; --muted:#625D55; --border:#E0D9CD; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',system-ui,sans-serif; line-height:1.65; }
+    header { position:sticky; top:0; z-index:20; background:rgba(250,248,244,0.96); backdrop-filter:blur(8px); border-bottom:1px solid var(--border); padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand { font-family:'Cormorant Garamond',serif; font-size:1.55rem; letter-spacing:0.14em; font-weight:600; text-decoration:none; color:var(--ink); }
+    .back { font-size:0.82rem; font-weight:600; text-decoration:none; color:var(--ink); border:1px solid var(--border); padding:7px 14px; border-radius:4px; }
+    .back:hover { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+    main { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:24px; border-bottom:1px solid var(--border); padding-bottom:12px; }
+    .tab { padding:8px 16px; border:1px solid var(--border); background:#fff; color:var(--ink); border-radius:99px; font-size:0.84rem; font-weight:600; cursor:pointer; text-decoration:none; }
+    .tab.is-active { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+    section { display:none; background:#fff; border:1px solid var(--border); border-radius:8px; padding:28px 24px; }
+    section.is-active { display:block; }
+    h1 { font-family:'Cormorant Garamond',serif; font-size:2rem; font-weight:500; margin:0 0 6px; }
+    h2 { font-size:1.05rem; margin:22px 0 8px; }
+    p, li { font-size:0.92rem; color:#2C2A26; }
+    ul { padding-left:20px; margin:6px 0 12px; }
+    .meta { font-size:0.78rem; color:var(--muted); margin-bottom:18px; }
+    .callout { background:var(--surface); border-left:3px solid var(--ink); padding:12px 14px; border-radius:4px; margin:16px 0; font-size:0.88rem; }
+    footer { text-align:center; padding:24px; font-size:0.78rem; color:var(--muted); border-top:1px solid var(--border); }
+    @media (max-width:600px) { section { padding:20px 16px; } h1 { font-size:1.65rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html">VÉLORA</a>
+    <a class="back" href="./index.html">← Back to Store</a>
+  </header>
+
+  <main>
+    <nav class="tabs" aria-label="Legal policies">
+      <a class="tab" href="#privacy" data-pol="privacy">Privacy Policy</a>
+      <a class="tab" href="#terms" data-pol="terms">Terms &amp; Conditions</a>
+      <a class="tab" href="#refunds" data-pol="refunds">Refund, Return &amp; Exchange</a>
+    </nav>
+
+    <section id="privacy">
+      <h1>Privacy Policy</h1>
+      <div class="meta">VÉLORA Direct Garment House · Erode, Tamil Nadu, India · Last updated: December 24, 2026</div>
+      <p>This Privacy Policy explains how VÉLORA ("we", "us", "our") collects, uses, protects, and retains your personal information when you create an account, browse our store, or purchase garments from us.</p>
+
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li><strong>Account &amp; Identity:</strong> Full name, email address, mobile number (+91), date of birth (used to verify minimum 18+ eligibility), calculated age, and optional gender selection (Male, Female, Prefer not to say).</li>
+        <li><strong>Delivery &amp; Orders:</strong> Shipping addresses, order history, garment selections (size, colour, quantity), GST invoice records, and customer support communications.</li>
+        <li><strong>Technical &amp; Cookies:</strong> Essential session cookies for authentication, shopping bag persistence, and basic security/rate-limiting telemetry.</li>
+      </ul>
+
+      <h2>2. How We Use Your Information</h2>
+      <p>We use your information to verify account eligibility (18+), authenticate logins and mobile OTPs, process verified orders and GST invoices, dispatch parcels, respond to defect/delivery complaints, prevent fraud, and comply with Indian tax and consumer protection laws.</p>
+
+      <h2>3. Third-Party Service Providers</h2>
+      <p>To operate a commercial store, we share only the minimum necessary data with trusted processors:</p>
+      <ul>
+        <li><strong>Supabase:</strong> Database, authentication, and encrypted file storage.</li>
+        <li><strong>Razorpay (when enabled):</strong> Payment processing and signature verification. VÉLORA does not store raw card numbers, CVVs, or UPI PINs on its servers.</li>
+        <li><strong>Shiprocket / Courier Partners (when enabled):</strong> Recipient name, delivery address, and phone number strictly to fulfil shipments and provide tracking updates.</li>
+        <li><strong>Email &amp; SMS Providers (Brevo / MSG91 when enabled):</strong> Order confirmations, invoices, and OTP verification codes.</li>
+      </ul>
+
+      <h2>4. Data Security &amp; Retention</h2>
+      <p>Database tables enforce Row Level Security (RLS) so customers cannot view another customer's profile, phone number, date of birth, orders, or invoices. Sensitive server secrets are never exposed to the browser. We retain GST invoices and statutory accounting records for the period mandated by Indian tax law.</p>
+
+      <h2>5. Your Rights &amp; Account Deletion</h2>
+      <p>You may update your profile details or submit an <strong>Account Deletion Request</strong> directly from your Account page or by contacting VÉLORA customer support. We process deletion requests subject to statutory retention obligations for completed GST invoices and dispute resolution.</p>
+
+      <div class="callout"><strong>Note:</strong> Please review this policy with a qualified Indian legal advisor prior to full commercial launch and insert your registered business email/phone in Store Settings.</div>
+    </section>
+
+    <section id="terms">
+      <h1>Terms &amp; Conditions</h1>
+      <div class="meta">VÉLORA Direct Garment House · Erode, Tamil Nadu, India · Last updated: December 24, 2026</div>
+      <p>By accessing or purchasing from VÉLORA ("WEAR YOUR VIBE."), you agree to these Terms &amp; Conditions under applicable laws of India.</p>
+
+      <h2>1. Eligibility</h2>
+      <p>Accounts and purchases are restricted to individuals aged <strong>18 years or older</strong> who provide accurate identity, date of birth, and contact information.</p>
+
+      <h2>2. Product Descriptions, Pricing &amp; Availability</h2>
+      <p>We strive to display accurate garment colours, GSM weights, measurements, and pricing. Minor lighting variations may occur across screens. All prices are displayed in INR and inclusive of applicable GST unless stated otherwise. Orders are subject to verified server-side stock availability.</p>
+
+      <h2>3. Orders &amp; Payment</h2>
+      <p>An order is confirmed <strong>only after server-side payment verification</strong> completes successfully. We reserve the right to cancel unpaid or unverified orders, pricing errors, or suspected fraudulent transactions. When online payment integration is temporarily unavailable, live checkout is disabled.</p>
+
+      <h2>4. Shipping &amp; Delivery</h2>
+      <p>Estimated dispatch and delivery timelines are provided at checkout and depend on destination PIN code and courier partner schedules. Risk of loss passes upon confirmed delivery to the provided shipping address.</p>
+
+      <h2>5. Cancellation, Defects &amp; Remedies</h2>
+      <p>Please review our <a href="#refunds">Refund, Cancellation, Return &amp; Exchange Policy</a> for detailed rules regarding cancellations, wrong/damaged/defective items, and statutory consumer rights.</p>
+
+      <h2>6. Intellectual Property &amp; Conduct</h2>
+      <p>All VÉLORA trademarks, garment designs, photography, copy, and software remain our intellectual property. Automated scraping, fraudulent chargebacks, or abuse of OTP/payment endpoints may result in permanent account suspension.</p>
+
+      <h2>7. Limitation of Liability &amp; Governing Law</h2>
+      <p>These terms are governed by the laws of India, with courts in Erode, Tamil Nadu having jurisdiction, subject to mandatory statutory rights available to consumers under the Consumer Protection Act, 2019.</p>
+    </section>
+
+    <section id="refunds">
+      <h1>Refund, Cancellation, Return &amp; Exchange Policy</h1>
+      <div class="meta">VÉLORA Direct Garment House · Erode, Tamil Nadu, India · Last updated: December 24, 2026</div>
+
+      <h2>1. Change-of-Mind Policy</h2>
+      <p>Because VÉLORA operates direct small-batch garment production, we do <strong>not</strong> offer returns, refunds, or exchanges solely for change of mind, colour preference, or buyer's remorse. Please inspect garment measurements, GSM details, and the size guide carefully before ordering.</p>
+
+      <h2>2. Order Cancellations</h2>
+      <p>Orders may be requested for cancellation only prior to dispatch/packing confirmation. Once handed over to our courier partner, standard cancellation is no longer available.</p>
+
+      <h2>3. Statutory Rights — Wrong, Damaged, Defective, or Missing Items</h2>
+      <div class="callout">Nothing in this policy limits or waives mandatory consumer remedies available under the <strong>Consumer Protection Act, 2019 (India)</strong>.</div>
+      <p>If you receive an item that is:</p>
+      <ul>
+        <li><strong>Wrong product, wrong size, or wrong colour</strong> compared to your confirmed order,</li>
+        <li><strong>Damaged in transit</strong> or showing a clear <strong>manufacturing defect</strong>, or</li>
+        <li><strong>Missing</strong> from your confirmed shipment,</li>
+      </ul>
+      <p>please report the issue within <strong>48 hours of delivery</strong> (or within a reasonable period as permitted by applicable law) with your Order ID and clear photos/unboxing video of the package, garment tag, and defect. Upon verification, VÉLORA will arrange a replacement, repair, or refund as appropriate under applicable law.</p>
+
+      <h2>4. Approved Refund Processing</h2>
+      <p>Where a refund is approved, it is issued strictly to the original payment method through our verified payment gateway and reflected according to your bank or UPI provider's standard settlement timeline (typically 5–7 business days).</p>
+    </section>
+  </main>
+
+  <footer>VÉLORA — WEAR YOUR VIBE. · Direct Garment House, Erode, Tamil Nadu, India</footer>
+
+  <script>
+    (function () {
+      const valid = ['privacy', 'terms', 'refunds'];
+      function show() {
+        const h = (location.hash || '#privacy').replace('#', '');
+        const key = valid.includes(h) ? h : 'privacy';
+        valid.forEach((k) => {
+          const sec = document.getElementById(k);
+          const tab = document.querySelector(`[data-pol="${k}"]`);
+          if (sec) sec.classList.toggle('is-active', k === key);
+          if (tab) tab.classList.toggle('is-active', k === key);
+        });
+      }
+      window.addEventListener('hashchange', show);
+      show();
+    })();
+  </script>
+</body>
+</html>
